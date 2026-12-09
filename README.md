@@ -46,6 +46,7 @@
 - **디렉터리 구조:**
   ```text
   project-root/
+  ├── FinalProjectPPT.pdf
   ├── README.md
   ├── books.txt          # 샘플 도서 데이터 (실행 시 자동 로드 및 갱신)
   ├── quotes.txt         # 샘플 문장 데이터 (실행 시 자동 로드 및 갱신)
