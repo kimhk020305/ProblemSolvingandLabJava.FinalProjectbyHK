@@ -64,20 +64,8 @@
 
 ## 5. 실행 방법
 
-### 방법 A. 터미널(CLI)에서 컴파일 및 실행
-프로젝트 최상위 폴더(`books.txt`, `quotes.txt`가 위치한 폴더)에서 아래 명령어를 순서대로 입력합니다.
-
-```bash
-# 1. 컴파일 (UTF-8 인코딩 지정)
-javac -encoding UTF-8 -d out src/*.java
-
-# 2. 실행
-java -cp out MainFrame
-```
-
-### 방법 B. IDE(IntelliJ IDEA / Eclipse)에서 실행
-1. 프로젝트를 열고 JDK 버전을 11 이상으로 설정합니다.
+1. src파일과 books.txt과 quotes.txts 을 다운로드 받고, JDK 버전을 11 이상으로 설정합니다.
 2. `src/MainFrame.java` 파일을 열어 `main()` 메소드를 실행합니다.
-3. 실행 작업 디렉터리(Working Directory)가 프로젝트 최상위 폴더로 되어 있으면 `books.txt`, `quotes.txt` 샘플 데이터가 자동으로 불러와집니다.
+3. 실행 작업 디렉터리가 프로젝트 최상위 폴더로 되어 있으면 `books.txt`, `quotes.txt` 샘플 데이터가 자동으로 불러와집니다.
 
 ---
